@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#121212" android:fitsSystemWindows="true">
+
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="56dp" android:background="#444444">
+        <Button android:id="@+id/btnExit" android:text="Exit" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content" android:layout_height="match_parent"/>
+        <Button android:id="@+id/btnExport" android:text="Export" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentEnd="true"/>
+    </RelativeLayout>
+
+    <com.kavel.motion.PreviewView android:id="@+id/preview"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:background="#444444">
+        <Button android:id="@+id/btnBack" android:text="←" style="?android:attr/borderlessButtonStyle" android:textSize="24sp" android:layout_width="80dp" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnPlay" android:text="▶" style="?android:attr/borderlessButtonStyle" android:textSize="24sp" android:layout_width="80dp" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnNext" android:text="→" style="?android:attr/borderlessButtonStyle" android:textSize="24sp" android:layout_width="80dp" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="240dp" android:background="#444444">
+    <ScrollView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/hint" android:text="Add this section " android:drawableEnd="@drawable/arrow" android:textSize="18sp" android:gravity="center" android:textColor="#AAA"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="8dp"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@+id/chips" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </HorizontalScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <Button android:id="@+id/btnCopy" android:text="C • Copy" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/opacityLabel" android:text="Opacity 100%" android:textColor="#FFF"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8dp"/>
+        <SeekBar android:id="@+id/opacity" android:max="100" android:progress="100"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@+id/input" android:hint="Text" android:textColor="#FFF" android:textColorHint="#777"
+            android:inputType="text" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+        <Button android:id="@+id/btnApply" android:text="Apply" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_width="76dp" android:layout_height="match_parent" android:orientation="vertical" android:background="@drawable/pill">
+        <Button android:id="@+id/btnMedia" android:text="Media" android:drawableTop="@drawable/square" style="?android:attr/borderlessButtonStyle" android:textSize="11sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnEffect" android:text="Effect" android:drawableTop="@drawable/effect" style="?android:attr/borderlessButtonStyle" android:textSize="11sp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
